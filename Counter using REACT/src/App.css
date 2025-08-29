@@ -1,0 +1,40 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  background-color: aqua;
+  border: 2px solid darkcyan;
+  border-radius: 20px;
+}
+
+.button{
+  /* Bootstrap blue */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin: 10px;
+}
+
+#button1:hover {
+  background-color: #037e22;   /* Darker blue on hover */
+}
+#button2:hover {
+  background-color: #f10808;   /* Darker blue on hover */
+}
+.heading{
+  background-color: azure;
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 7px;
+}
+.counter{
+  background-color: rgb(93, 218, 218);
+  border: 1px solid rgb(107, 55, 228);
+  border-radius: 10px;
+  padding: auto;
+}
